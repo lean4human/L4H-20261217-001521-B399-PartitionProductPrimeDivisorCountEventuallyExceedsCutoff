@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001521-B399-PartitionProductPrimeDivisorCountEventuallyExceedsCutoff",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "42202bba9aaa4c4a28955f28022bcc29b76a59b8e2c5d9c9bad1674b516188c9",
+      "source": {
+        "revision": "18c9017aeaf36c592636e0c8e95ed25fb16b7455",
+        "path": "README.md",
+        "sha256": "66d3d3509ec15379ed0ce77f7fe5b3d52ac13e017aee94e671cb2efc730467ce",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1106, second question, asking whether the count eventually exceeds the cutoff.",
+        "prior_credit": "Paul Erdős posed the question at Oberwolfach in 1986. Schinzel's divergence result and the logarithmic lower bound of Schinzel and Wirsing give background for this stronger question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $p(k)$ be the number of partitions of $k$. Let $F(n)$ be the number of distinct prime divisors of the following product.\n\n$$\n\\prod_{k=1}^{n} p(k)\n$$\n\nIs $F(n)>n$ for all sufficiently large $n$?",
+          "title": "Does the distinct prime divisor count for products of partition numbers eventually exceed the cutoff?",
+          "value": "This target asks for a strict inequality at every sufficiently large cutoff and fixes the threshold comparison in Erdős's second question."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，记 $p(k)$ 为 $k$ 的整数分拆数。记 $F(n)$ 为下列乘积的不同素因子个数。\n\n$$\n\\prod_{k=1}^{n} p(k)\n$$\n\n对所有充分大的 $n$，是否都有 $F(n)>n$？",
+          "title": "整数分拆数乘积的不同素因子个数最终是否超过乘积的项数",
+          "value": "该命题要求对每个充分大的截断位置都成立严格不等式，明确表述了埃尔德什第二问所要求的比较。"
+        }
+      }
+    }
+  }
 }
